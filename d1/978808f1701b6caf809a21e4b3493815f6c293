@@ -1,0 +1,26 @@
+src/main/native-chat/agent-model-catalog/agent-project-model-override.ts
+  s_dc3e981369a5cf::t_f8281ad5b359b2 58,117,142,146-148,152-153
+  s_dc3e981369a5cf::t_f8530a7d929347 5,116,141
+  s_dc3e981369a5cf::t_4952800367dfac 149-151,202-204
+src/main/acp/session/acp-structured-acquire.ts
+  s_dc3e981369a5cf::t_f8530a7d929347 83
+src/main/acp/options/acp-launch-options.ts
+  s_dc3e981369a5cf::t_4952800367dfac 2-5
+  s_dc3e981369a5cf::t_f8530a7d929347 6-7,9,15,17-18,21-27,31-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d1978808f1701b6caf809a21e4b3493815f6c293",
+  "prompts": {},
+  "sessions": {
+    "s_dc3e981369a5cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29895-cc35-72e3-8984-ed34d15e94ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YunZhouDev <197858118+YunZhouDev@users.noreply.github.com>"
+    }
+  }
+}
