@@ -1,0 +1,20 @@
+src/renderer/src/components/activity/inbox/activity-inbox.test.ts
+  s_dc3e981369a5cf::t_12627fb3db6d4b 2,4-5,80-101
+  s_dc3e981369a5cf::t_5fcdfbdc641c24 102-103
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c8c2fc13cfb60a20db80b7a77060eb3d317a17dd",
+  "prompts": {},
+  "sessions": {
+    "s_dc3e981369a5cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29895-cc35-72e3-8984-ed34d15e94ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YunZhouDev <197858118+YunZhouDev@users.noreply.github.com>"
+    }
+  }
+}
