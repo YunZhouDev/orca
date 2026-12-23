@@ -1,0 +1,22 @@
+src/main/native-chat/agent-model-catalog/agent-model-catalog-entry.ts
+  s_dc3e981369a5cf::t_481fc6e411e96a 324-327
+  s_dc3e981369a5cf::t_8a3185980d0140 315
+src/main/native-chat/agent-model-catalog/agent-model-catalog-persistence-ttl.test.ts
+  s_dc3e981369a5cf::t_df99aaa93a4f36 787-808
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1a0e389a3137781bcc885ac52934da9ede84996f",
+  "prompts": {},
+  "sessions": {
+    "s_dc3e981369a5cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29895-cc35-72e3-8984-ed34d15e94ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YunZhouDev <197858118+YunZhouDev@users.noreply.github.com>"
+    }
+  }
+}
