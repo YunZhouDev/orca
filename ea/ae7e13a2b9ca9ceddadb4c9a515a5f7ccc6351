@@ -1,0 +1,39 @@
+src/main/native-chat/agent-model-catalog/agent-project-model-override.ts
+  s_dc3e981369a5cf::t_1775e022b30210 57-58,114,188
+src/main/acp/options/acp-launch-options.ts
+  s_dc3e981369a5cf::t_df84ee1e42a1f0 3-11,22
+  s_dc3e981369a5cf::t_1775e022b30210 1-2,12-21
+src/main/native-chat/agent-model-catalog/agent-model-catalog-droid-default.test.ts
+  s_dc3e981369a5cf::t_df84ee1e42a1f0 5-6,14-47
+  s_2edf2507774d1e::t_daadb6242e8161 48
+src/main/acp/session/acp-structured-acquire.ts
+  s_dc3e981369a5cf::t_df84ee1e42a1f0 25,83
+src/main/acp/options/acp-structured-options.ts
+  s_dc3e981369a5cf::t_8b8c3d05689a4a 27-30
+  s_dc3e981369a5cf::t_1d6d1eb08e72a6 297,299
+  s_dc3e981369a5cf::t_1775e022b30210 298
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "eaae7e13a2b9ca9ceddadb4c9a515a5f7ccc6351",
+  "prompts": {},
+  "sessions": {
+    "s_2edf2507774d1e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2a17f-f93b-7060-81c0-14ae42f1cc1c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YunZhouDev <197858118+YunZhouDev@users.noreply.github.com>"
+    },
+    "s_dc3e981369a5cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29895-cc35-72e3-8984-ed34d15e94ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YunZhouDev <197858118+YunZhouDev@users.noreply.github.com>"
+    }
+  }
+}
