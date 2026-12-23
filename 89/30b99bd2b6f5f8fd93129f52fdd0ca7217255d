@@ -1,0 +1,25 @@
+src/main/native-chat/agent-model-catalog/agent-model-catalog-droid-default.test.ts
+  s_dc3e981369a5cf::t_a41809c34c77f5 1-38,43-44,59-60,65-71
+  s_dc3e981369a5cf::t_bdb04cb5d1f810 39-42,45-58,61-64
+src/main/native-chat/agent-model-catalog/agent-project-model-override.ts
+  s_dc3e981369a5cf::t_e998fcf6277462 9,111,116
+  s_dc3e981369a5cf::t_bdb04cb5d1f810 112-115
+src/main/native-chat/agent-model-catalog/agent-project-model-config-keys.ts
+  s_dc3e981369a5cf::t_e998fcf6277462 135-147
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8930b99bd2b6f5f8fd93129f52fdd0ca7217255d",
+  "prompts": {},
+  "sessions": {
+    "s_dc3e981369a5cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29895-cc35-72e3-8984-ed34d15e94ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YunZhouDev <197858118+YunZhouDev@users.noreply.github.com>"
+    }
+  }
+}
