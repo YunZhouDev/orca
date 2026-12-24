@@ -1,0 +1,41 @@
+src/main/acp/options/acp-structured-options.ts
+  s_dc3e981369a5cf::t_c088f844d8c8c2 27,293,295-298
+src/main/native-chat/agent-model-catalog/agent-project-model-override.ts
+  s_dc3e981369a5cf::t_030c140be7d57a 28,32,44
+  s_dc3e981369a5cf::t_8a9374203ed5ff 6,39,42,227-231,234-248
+  s_dc3e981369a5cf::t_a17d3c017932b5 232-233
+  s_dc3e981369a5cf::t_c088f844d8c8c2 131,135,183
+  s_dc3e981369a5cf::t_6e189dc724460f 249
+src/main/native-chat/agent-model-catalog/agent-project-model-config-keys.ts
+  s_dc3e981369a5cf::t_a17d3c017932b5 160,165-168,170-173
+  s_dc3e981369a5cf::t_030c140be7d57a 159,169
+  s_dc3e981369a5cf::t_8a9374203ed5ff 4,149-158,161-164,174-176
+  s_dc3e981369a5cf::t_d2aa58e590437c 177-178
+src/main/native-chat/agent-model-catalog/agent-model-catalog-workspace.ts
+  s_dc3e981369a5cf::t_8a9374203ed5ff 9,122-124,129
+  s_dc3e981369a5cf::t_a17d3c017932b5 120-121
+src/main/native-chat/agent-model-catalog/agent-model-catalog-droid-settings.ts
+  s_dc3e981369a5cf::t_a17d3c017932b5 5-8,30-32,36-39,48-53
+  s_dc3e981369a5cf::t_8a9374203ed5ff 1-4,9-29,33-35,40-47,54-60
+src/main/native-chat/agent-model-catalog/agent-model-catalog-droid-default.test.ts
+  s_dc3e981369a5cf::t_030c140be7d57a 76-77
+  s_dc3e981369a5cf::t_8d48fae8013895 28-29,57,68,73-75,78,80-85
+src/main/acp/session/acp-structured-acquire.ts
+  s_dc3e981369a5cf::t_c088f844d8c8c2 25,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "dd6672688f6adf82346dbd18f75a585b5f758319",
+  "prompts": {},
+  "sessions": {
+    "s_dc3e981369a5cf": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29895-cc35-72e3-8984-ed34d15e94ad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "YunZhouDev <197858118+YunZhouDev@users.noreply.github.com>"
+    }
+  }
+}
